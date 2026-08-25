@@ -13,6 +13,7 @@ import {
   Mail,
   ShieldCheck,
 } from "lucide-react";
+import Link from "next/link";
 import { useState } from "react";
 
 const features = [
@@ -25,7 +26,7 @@ export default function LoginPage() {
   const [showPassword, setShowPassword] = useState(false);
 
   return (
-    <main className="min-h-screen bg-slate-950 text-slate-100">
+    <main className="min-h-screen bg-slate-950 text-slate-100 font-inter">
       <div className="mx-auto flex min-h-screen max-w-7xl items-center justify-center px-4 py-10 sm:px-6 lg:px-8">
         <div className="grid w-full overflow-hidden rounded-3xl border border-slate-800 bg-card shadow-[0_30px_80px_rgba(15,23,42,0.85)] lg:grid-cols-[1.1fr_0.9fr]">
           <section className="relative hidden overflow-hidden border-r border-slate-800 bg-[radial-gradient(circle_at_top_left,_rgba(59,130,246,0.2),_transparent_35%),linear-gradient(135deg,#0b1220_0%,#111827_38%,#0f172a_100%)] p-8 lg:flex lg:flex-col lg:justify-between">
@@ -145,14 +146,16 @@ export default function LoginPage() {
                   </div>
                 </div>
 
-                <Button
-                  type="submit"
-                  size="lg"
-                  className="h-12 w-full rounded-xl bg-blue-500 text-base font-medium text-white shadow-lg shadow-blue-500/20 hover:bg-blue-400"
-                >
-                  Entrar
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Button>
+                <Link href="/dashboard">
+                  <Button
+                    type="submit"
+                    size="lg"
+                    className="h-12 w-full rounded-xl bg-blue-500 text-base font-medium text-white shadow-lg shadow-blue-500/20 hover:bg-blue-400"
+                  >
+                    Entrar
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </Button>
+                </Link>
               </form>
 
               <div className="mt-6 border-t border-slate-800 pt-5 text-center text-sm text-slate-400">
