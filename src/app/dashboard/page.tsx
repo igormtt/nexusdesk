@@ -3,7 +3,11 @@
 import Header from "./components/header";
 import Lista from "./components/Lista";
 
-export default function DashboardPage() {
+export default function DashboardPage({
+  params,
+}: {
+  params: { chave: string };
+}) {
   return (
     <main className="flex flex-col ">
       <Header />
